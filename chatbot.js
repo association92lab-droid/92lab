@@ -147,6 +147,12 @@
       liens: [{ t: 'Aller à Level Up', h: 'level-up.html' }]
     },
     {
+      id: 'cagnotte',
+      mots: ['cagnotte*', 'don', 'dons', 'donner', 'faire un don', 'soutenir', 'soutien financier', 'voyage*', 'pleneuf*', 'char a voile', 'financer', 'participer a la cagnotte'],
+      r: '<b>Cagnotte en ligne</b> 🌊 Jusqu\'au <b>25 janvier 2027</b>, tu peux aider <b>25 élèves du collège Georges Pompidou</b> à partir en voyage scientifique à Pléneuf-Val-André (20 au 24 avril 2027) : météo, char à voile, itinéraires de vol… Chaque don compte, même petit !',
+      liens: [{ t: 'Faire un don', h: 'https://trousseaprojets.fr/projet/25094-voyage-scientifique-pour-les-eleves-de-vlg' }, { t: 'Voir sur le site', h: 'index.html#cagnotte' }]
+    },
+    {
       id: 'radar',
       mots: ['radar', 'video*', 'article*', 'documentaire*', 'lien utile', 'liens utiles', 'site de science', 'sites de sciences', 'chaine*', 'youtube', 'me cultiver', 'en savoir plus sur les sciences'],
       r: '<b>Le Radar</b> 📡 Dans Flash Lab, les vidéos, articles et liens que le Lab a repérés pour nourrir ta curiosité scientifique : à voir, à lire, à explorer !',

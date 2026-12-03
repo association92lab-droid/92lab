@@ -644,3 +644,13 @@
       });
   });
 })();
+
+
+// Contenus à durée limitée : data-expire="AAAA-MM-JJ" => masqué le lendemain de cette date
+(function () {
+  var d = new Date();
+  var aujourdhui = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  document.querySelectorAll('[data-expire]').forEach(function (x) {
+    if (aujourdhui > x.getAttribute('data-expire')) x.hidden = true;
+  });
+})();

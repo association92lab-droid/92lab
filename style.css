@@ -2545,3 +2545,14 @@ html { scroll-behavior: smooth; }
 .verrou-message { margin: 10px 0 0; color: #ff9aa8; }
 .verrou-image { display: block; max-width: 100%; border-radius: 12px; margin: 14px 0; }
 .verrou-resultat[hidden], .verrou-form[hidden], .verrou-message[hidden] { display: none; }
+
+/* Cagnotte */
+[data-expire][hidden] { display: none !important; }
+.cagnotte { display: grid; grid-template-columns: minmax(220px, 300px) 1fr; gap: 32px; align-items: center; background: #101019; border: 1px solid #25253a; border-left: 4px solid #ffd23f; border-radius: 20px; padding: 26px; }
+.cagnotte-affiche img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45); transition: transform 0.2s; }
+.cagnotte-affiche:hover img { transform: scale(1.02); }
+.cagnotte-texte h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 10px 0 12px; }
+.cagnotte-texte p { color: #d7d7e2; line-height: 1.6; margin: 0 0 12px; }
+.cagnotte-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 18px; }
+.cagnotte-lien { color: var(--bleu-clair); font-weight: 700; }
+@media (max-width: 760px) { .cagnotte { grid-template-columns: 1fr; padding: 18px; } .cagnotte-affiche { max-width: 260px; margin: 0 auto; } }
