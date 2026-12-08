@@ -2560,3 +2560,8 @@ html { scroll-behavior: smooth; }
 /* Relais d'info (ville) */
 .relais { border-left-color: var(--bleu-clair); grid-template-columns: minmax(200px, 280px) 1fr; }
 .relais .cagnotte-affiche img { box-shadow: none; }
+
+/* Écart réduit entre cagnotte et relais */
+.section-cagnotte { padding-bottom: 20px; }
+.section-relais { padding-top: 0; padding-bottom: 20px; }
+@media (max-width: 760px) { .section-cagnotte, .section-relais { padding-bottom: 12px; } }
