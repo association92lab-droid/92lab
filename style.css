@@ -2565,3 +2565,6 @@ html { scroll-behavior: smooth; }
 .section-cagnotte { padding-bottom: 20px; }
 .section-relais { padding-top: 0; padding-bottom: 20px; }
 @media (max-width: 760px) { .section-cagnotte, .section-relais { padding-bottom: 12px; } }
+
+.section-numerique { padding-bottom: 20px; }
+.section-numerique + .section-cagnotte { padding-top: 0; }
