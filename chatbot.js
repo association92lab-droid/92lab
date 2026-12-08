@@ -57,21 +57,33 @@
       liens: [{ t: 'Remplir le formulaire', h: 'adherer.html' }]
     },
     {
+      id: 'anglais',
+      mots: ['anglais', 'english', 'langue*', 'parler anglais', 'conversation', 'lets talk', 'saynete*', 'ateliers d anglais'],
+      r: '<b>Ateliers d\'anglais « Let\'s talk ! »</b> 🇬🇧 Pour les <b>CE2, CM1, CM2 et collégiens</b> : on discute, on joue, on fait de petites saynètes, sans stress et sans notes.<br>📅 <b>Le mercredi</b> : 15h–16h pour le primaire, 16h–17h pour le collège<br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
+      liens: [{ t: 'Voir le flyer', h: 'images/flyer-anglais.pdf' }, { t: 'Nouveaux ateliers', h: 'index.html#nouveaux-ateliers' }]
+    },
+    {
+      id: 'brevet',
+      mots: ['brevet*', 'dnb', 'oral du brevet', 'preparation*', 'examen*', '3eme', 'troisieme', 'francais', 'histoire*', 'geographie', 'geo', 'emc', 'oral', 'redaction', 'objectif brevet'],
+      r: '<b>Atelier « Objectif brevet ! »</b> 🎓 Pour les <b>élèves de 3e (brevet 2027)</b> : français (travail sur le texte, rédaction), histoire-géographie et EMC (analyse de documents, développement construit) et <b>oral du brevet</b> (choisir son projet, construire son exposé, s\'entraîner devant un jury).<br>📅 <b>Le samedi de 9h à 11h</b><br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
+      liens: [{ t: 'Voir le flyer', h: 'images/flyer-brevet.pdf' }, { t: 'Nouveaux ateliers', h: 'index.html#nouveaux-ateliers' }]
+    },
+    {
       id: 'horaires',
       mots: ['horaire*', 'heure*', 'quand', 'vendredi', 'jour*', 'planning', 'calendrier', 'annule*', 'a quelle heure', 'semaine'],
-      r: '<b>Les ateliers ont lieu tous les vendredis</b>, à l\'espace Nelly Roussel, en salle Océan. Depuis le 30 octobre, c\'est adapté à chaque âge :<br>🧩 <b>Du CP à la 6ème</b> : 17h – 18h, Scratch, avec Nathan<br>💻 <b>De la 5ème à la 3ème</b> : 17h – 19h, Python, IA, Java…, avec Naïm<br>Pour l\'instant, il n\'y a pas d\'ateliers les autres jours.<br>En cas d\'annulation, c\'est annoncé sur la page « Ça bouge ! ».',
+      r: '<b>Les ateliers ont lieu tous les vendredis</b>, à l\'espace Nelly Roussel, en salle Océan. Depuis le 30 octobre, c\'est adapté à chaque âge :<br>🧩 <b>Du CP à la 6ème</b> : 17h – 18h, Scratch, avec Nathan<br>💻 <b>De la 5ème à la 3ème</b> : 17h – 19h, Python, IA, Java…, avec Naïm<br>Il y a aussi de <b>nouveaux ateliers</b> : <b>anglais le mercredi</b> (15h–16h primaire, 16h–17h collège) et <b>préparation au brevet le samedi</b> de 9h à 11h (3e), square Albert Camus.<br>En cas d\'annulation, c\'est annoncé sur la page « Ça bouge ! ».',
       liens: [{ t: 'Voir les actualités', h: 'index.html#ca-bouge' }]
     },
     {
       id: 'ateliers',
       mots: ['atelier*', 'labo', 'pole*', 'activite*', 'programmation', 'robotique', 'electronique', 'maths', 'mathematique*', 'physique', 'chimie', 'biologie', 'astronomie', 'ecologie', 'science*', 'proposez', 'faites'],
-      r: 'Le Labo, c\'est <b>neuf pôles</b> pour expérimenter, comprendre et créer :<br>💻 Numérique & Code · 🤖 Robotique & Électronique · 🔬 Sciences exactes · 🌍 Vivant & Univers · 📚 Soutien scolaire · 🎤 Rencontres & Conférences · 🗣️ Expression & Langues · 🧭 Sorties & Découvertes · 🏆 Concours & Défis.<br>Les ateliers de programmation ont lieu <b>le vendredi</b> : <b>Scratch</b> du CP à la 6ème (17h – 18h, avec Nathan) et <b>Python, IA, Java…</b> de la 5ème à la 3ème (17h – 19h, avec Naïm).',
+      r: 'Le Labo, c\'est <b>neuf pôles</b> pour expérimenter, comprendre et créer :<br>💻 Numérique & Code · 🤖 Robotique & Électronique · 🔬 Sciences exactes · 🌍 Vivant & Univers · 📚 Soutien scolaire · 🎤 Rencontres & Conférences · 🗣️ Expression & Langues · 🧭 Sorties & Découvertes · 🏆 Concours & Défis.<br>Nouveau : des <b>ateliers d\'anglais</b> (mercredi) et une <b>préparation au brevet</b> pour les 3e (samedi 9h–11h).<br>Les ateliers de programmation ont lieu <b>le vendredi</b> : <b>Scratch</b> du CP à la 6ème (17h – 18h, avec Nathan) et <b>Python, IA, Java…</b> de la 5ème à la 3ème (17h – 19h, avec Naïm).',
       liens: [{ t: 'Découvrir le Labo', h: 'index.html#labo' }]
     },
     {
       id: 'age',
       mots: ['age*', 'ans', 'a partir de', 'trop jeune', 'trop vieux', 'enfant*', 'ecole', 'college', 'lycee', 'primaire'],
-      r: 'Les ateliers sont ouverts <b>du CP à la 3ème</b> : du CP à la 6ème (Scratch) et de la 5ème à la 3ème (Python, IA, Java…).<br>Les fiches de révision et quiz de Level Up s\'adressent aux élèves <b>du CE2 à la 3ème</b>.',liens: [{ t: 'Voir les horaires', h: 'index.html#ca-bouge' }]
+      r: 'Les ateliers sont ouverts <b>du CP à la 3ème</b> : du CP à la 6ème (Scratch) et de la 5ème à la 3ème (Python, IA, Java…).<br>Les ateliers d\'anglais accueillent les <b>CE2 au collège</b> et la préparation au brevet les <b>3e</b>.<br>Les fiches de révision et quiz de Level Up s\'adressent aux élèves <b>du CE2 à la 3ème</b>.',liens: [{ t: 'Voir les horaires', h: 'index.html#ca-bouge' }]
     },
     {
       id: 'ordi',
@@ -200,6 +212,8 @@
   var CHIPS = [
     { t: 'Adhérer', q: 'adhérer' },
     { t: 'Horaires', q: 'horaires' },
+    { t: 'Ateliers d\'anglais', q: 'ateliers d\'anglais' },
+    { t: 'Préparation au brevet', q: 'préparation au brevet' },
     { t: 'Âge', q: 'à partir de quel âge ?' },
     { t: 'Quel matériel ?', q: 'faut-il apporter son ordinateur ?' },
     { t: 'Devenir bénévole', q: 'je veux devenir bénévole' },
