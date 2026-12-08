@@ -59,19 +59,19 @@
     {
       id: 'anglais',
       mots: ['anglais', 'english', 'langue*', 'parler anglais', 'conversation', 'lets talk', 'saynete*', 'ateliers d anglais'],
-      r: '<b>Ateliers d\'anglais « Let\'s talk ! »</b> 🇬🇧 Pour les <b>CE2, CM1, CM2 et collégiens</b> : on discute, on joue, on fait de petites saynètes, sans stress et sans notes.<br>📅 <b>Le mercredi</b> : 15h–16h pour le primaire, 16h–17h pour le collège<br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
+      r: '<b>Ateliers d\'anglais « Let\'s talk ! »</b> 🇬🇧 Pour les <b>CE2, CM1, CM2 et collégiens</b> : on discute, on joue, on fait de petites saynètes, sans stress et sans notes.<br>📅 <b>Le mercredi</b> : 15h–16h pour le primaire, 16h–17h pour le collège (début le <b>mercredi 9 décembre</b>)<br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
       liens: [{ t: 'Voir le flyer', h: 'images/flyer-anglais.pdf' }, { t: 'Nouveaux ateliers', h: 'index.html#nouveaux-ateliers' }]
     },
     {
       id: 'brevet',
       mots: ['brevet*', 'dnb', 'oral du brevet', 'preparation*', 'examen*', '3eme', 'troisieme', 'francais', 'histoire*', 'geographie', 'geo', 'emc', 'oral', 'redaction', 'objectif brevet'],
-      r: '<b>Atelier « Objectif brevet ! »</b> 🎓 Pour les <b>élèves de 3e (brevet 2027)</b> : français (travail sur le texte, rédaction), histoire-géographie et EMC (analyse de documents, développement construit) et <b>oral du brevet</b> (choisir son projet, construire son exposé, s\'entraîner devant un jury).<br>📅 <b>Le samedi de 9h à 11h</b><br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
+      r: '<b>Atelier « Objectif brevet ! »</b> 🎓 Pour les <b>élèves de 3e (brevet 2027)</b> : français (travail sur le texte, rédaction), histoire-géographie et EMC (analyse de documents, développement construit) et <b>oral du brevet</b> (choisir son projet, construire son exposé, s\'entraîner devant un jury).<br>📅 <b>Le samedi de 9h à 11h</b> (début le <b>samedi 12 décembre</b>)<br>📍 Square Albert Camus (VLG)<br>💶 15 € l\'année (tarif de lancement), places limitées.<br>Inscriptions : Méline 07 81 77 49 77 · Haissatou 06 01 32 34 46 · association92lab@gmail.com',
       liens: [{ t: 'Voir le flyer', h: 'images/flyer-brevet.pdf' }, { t: 'Nouveaux ateliers', h: 'index.html#nouveaux-ateliers' }]
     },
     {
       id: 'horaires',
       mots: ['horaire*', 'heure*', 'quand', 'vendredi', 'jour*', 'planning', 'calendrier', 'annule*', 'a quelle heure', 'semaine'],
-      r: '<b>Les ateliers ont lieu tous les vendredis</b>, à l\'espace Nelly Roussel, en salle Océan. Depuis le 30 octobre, c\'est adapté à chaque âge :<br>🧩 <b>Du CP à la 6ème</b> : 17h – 18h, Scratch, avec Nathan<br>💻 <b>De la 5ème à la 3ème</b> : 17h – 19h, Python, IA, Java…, avec Naïm<br>Il y a aussi de <b>nouveaux ateliers</b> : <b>anglais le mercredi</b> (15h–16h primaire, 16h–17h collège) et <b>préparation au brevet le samedi</b> de 9h à 11h (3e), square Albert Camus.<br>En cas d\'annulation, c\'est annoncé sur la page « Ça bouge ! ».',
+      r: '<b>Les ateliers ont lieu tous les vendredis</b>, à l\'espace Nelly Roussel, en salle Océan. Depuis le 30 octobre, c\'est adapté à chaque âge :<br>🧩 <b>Du CP à la 6ème</b> : 17h – 18h, Scratch, avec Nathan<br>💻 <b>De la 5ème à la 3ème</b> : 17h – 19h, Python, IA, Java…, avec Naïm<br>Il y a aussi de <b>nouveaux ateliers</b> : <b>anglais le mercredi</b> (15h–16h primaire, 16h–17h collège, début le 9 décembre) et <b>préparation au brevet le samedi</b> de 9h à 11h (3e, début le 12 décembre), square Albert Camus.<br>En cas d\'annulation, c\'est annoncé sur la page « Ça bouge ! ».',
       liens: [{ t: 'Voir les actualités', h: 'index.html#ca-bouge' }]
     },
     {
