@@ -2556,3 +2556,7 @@ html { scroll-behavior: smooth; }
 .cagnotte-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 18px; }
 .cagnotte-lien { color: var(--bleu-clair); font-weight: 700; }
 @media (max-width: 760px) { .cagnotte { grid-template-columns: 1fr; padding: 18px; } .cagnotte-affiche { max-width: 260px; margin: 0 auto; } }
+
+/* Relais d'info (ville) */
+.relais { border-left-color: var(--bleu-clair); grid-template-columns: minmax(200px, 280px) 1fr; }
+.relais .cagnotte-affiche img { box-shadow: none; }
