@@ -56,6 +56,7 @@
   var antiseche = document.querySelector('.antiseche');
   var radarBloc = document.querySelector('.radar');
   var billets = Array.prototype.slice.call(document.querySelectorAll('.billet'));
+  var uneBloc = document.querySelector('.une');
 
   var tetes = Array.prototype.slice.call(document.querySelectorAll('.rubrique-tete'));
   var bientots = Array.prototype.slice.call(document.querySelectorAll('.rubrique-bientot'));
@@ -71,7 +72,7 @@
     var lien = t.querySelector('.rubrique-lien');
     var rub = t.getAttribute('data-rub');
     var total = compter(rub);
-    if (total <= (rub === 'opportunites' ? 1 : APERCU)) lien.hidden = true;
+    if (rub === 'une' || total <= (rub === 'opportunites' ? 1 : APERCU)) lien.hidden = true;
     else lien.textContent = 'Voir tout (' + total + ')';
     lien.addEventListener('click', function () {
       filtrer(rub);
@@ -82,6 +83,8 @@
   function filtrer(cat) {
     var n = 0;
     var tout = cat === 'tout';
+    var modeUne = cat === 'une';
+    if (uneBloc) uneBloc.hidden = !(modeUne || tout);
     var modeAntiseche = cat === 'antiseche';
     if (antiseche) antiseche.hidden = !(modeAntiseche || tout);
     document.querySelectorAll('.antiseche-item').forEach(function (x, i) {
@@ -105,7 +108,7 @@
       });
     }
     var modeBillets = cat === 'opportunites' || modeRadar;
-    galerie.hidden = modeAntiseche || modeBillets;
+    galerie.hidden = modeAntiseche || modeBillets || modeUne;
     var compteurs = {};
     photos.forEach(function (p) {
       var c = p.getAttribute('data-categorie');
@@ -115,7 +118,7 @@
     });
     tetes.forEach(function (t) { t.hidden = !tout; });
     bientots.forEach(function (x) { x.hidden = !tout; });
-    vide.hidden = modeAntiseche || modeBillets || n > 0 || bn > 0;
+    vide.hidden = modeAntiseche || modeBillets || modeUne || n > 0 || bn > 0;
     filtres.forEach(function (f) {
       f.classList.toggle('actif', f.getAttribute('data-filtre') === cat);
     });
@@ -185,6 +188,7 @@
 
   filtrer('tout');
   if (location.hash === '#antiseche') filtrer('antiseche');
+  if (location.hash === '#une') filtrer('une');
   if (location.hash === '#opportunites') filtrer('opportunites');
   if (location.hash === '#radar') filtrer('radar');
 })();

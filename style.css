@@ -2568,3 +2568,10 @@ html { scroll-behavior: smooth; }
 
 .section-numerique { padding-bottom: 20px; }
 .section-numerique + .section-cagnotte { padding-top: 0; }
+
+/* Flash Lab : À la une */
+.une { display: grid; gap: 20px; margin-bottom: 36px; }
+.une[hidden] { display: none; }
+.une-carte[hidden] { display: none; }
+.une-carte .cagnotte { margin: 0; max-width: none; width: 100%; }
+.filtre-une { }
