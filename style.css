@@ -2602,3 +2602,12 @@ html { scroll-behavior: smooth; }
 .flyer-corps { display: flex; flex-direction: column; align-self: stretch; flex: 1; min-width: 0; }
 .flyer-corps .flyer-details { flex-grow: 1; }
 .flyer-corps .cta { margin-top: 6px; align-self: flex-start; }
+
+/* Flyer complet (non recadré) dans Hors les murs */
+.evenement-image.evenement-flyer { height: auto; flex-basis: 300px; }
+.evenement-flyer a { display: block; }
+.evenement-flyer img { height: auto; object-fit: contain; }
+@media (max-width: 760px) { .evenement-image.evenement-flyer { flex-basis: auto; max-width: 300px; margin: 0 auto; } }
+
+.section-ipsa { padding-bottom: 20px; }
+.section-ipsa + .section-numerique { padding-top: 0; }
