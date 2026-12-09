@@ -69,6 +69,12 @@
       liens: [{ t: 'Voir le flyer', h: 'images/flyer-brevet.pdf' }, { t: 'Nouveaux ateliers', h: 'index.html#nouveaux-ateliers' }]
     },
     {
+      id: 'ipsa',
+      mots: ['ipsa', 'ingenieur*', 'aeronautique*', 'spatial*', 'espace', 'ivry', 'orientation', 'metier*', 'avion*', 'fusee*'],
+      r: '<b>Sortie « Cap sur l\'IPSA ! »</b> 🚀 Pour les <b>élèves de 3e</b> : une journée découverte des métiers de l\'ingénieur à l\'IPSA, école d\'ingénieurs de l\'air et de l\'espace (campus de Paris-Ivry).<br>📅 Une date au choix, à fixer avec les familles : <b>samedi 16 janvier</b>, <b>lundi 8 février</b> ou <b>samedi 13 mars 2027</b>.<br>Inscriptions : Méline 07 81 77 49 77 · association92lab@gmail.com',
+      liens: [{ t: 'Voir la sortie', h: 'hors-les-murs.html' }, { t: 'Voir le flyer', h: 'images/flyer-ipsa.pdf' }]
+    },
+    {
       id: 'horaires',
       mots: ['horaire*', 'heure*', 'quand', 'vendredi', 'jour*', 'planning', 'calendrier', 'annule*', 'a quelle heure', 'semaine'],
       r: '<b>Les ateliers ont lieu tous les vendredis</b>, à l\'espace Nelly Roussel, en salle Océan. Depuis le 30 octobre, c\'est adapté à chaque âge :<br>🧩 <b>Du CP à la 6ème</b> : 17h – 18h, Scratch, avec Nathan<br>💻 <b>De la 5ème à la 3ème</b> : 17h – 19h, Python, IA, Java…, avec Naïm<br>Il y a aussi de <b>nouveaux ateliers</b> : <b>anglais le mercredi</b> (15h–16h primaire, 16h–17h collège, début le 9 décembre) et <b>préparation au brevet le samedi</b> de 9h à 11h (3e, début le 12 décembre), square Albert Camus.<br>En cas d\'annulation, c\'est annoncé sur la page « Ça bouge ! ».',
