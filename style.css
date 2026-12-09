@@ -2597,3 +2597,8 @@ html { scroll-behavior: smooth; }
   .cagnotte.relais { grid-template-columns: 1fr; padding: 18px; }
   .cagnotte.relais .cagnotte-affiche { max-width: 260px; margin: 0 auto; }
 }
+
+/* Boutons des flyers alignés en bas des cartes */
+.flyer-corps { display: flex; flex-direction: column; align-self: stretch; flex: 1; min-width: 0; }
+.flyer-corps .flyer-details { flex-grow: 1; }
+.flyer-corps .cta { margin-top: 6px; align-self: flex-start; }
