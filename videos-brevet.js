@@ -129,4 +129,13 @@ window.VIDEOS_BREVET = [
     lien: "https://www.youtube.com/watch?v=wv5vrIbyFys"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Le cours lu : Les espaces productifs et leurs évolutions",
+    chaine: "Prof Montalibet",
+    lien: "https://www.youtube.com/watch?v=X4oyakK9a7w"
+  },
+
 ];
