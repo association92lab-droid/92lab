@@ -397,6 +397,23 @@
     question();
   }
 
+  // Level Up : les blocs « Fiches » et « Quiz » sont repliés ; un clic sur leur titre les déroule
+  function ouvrirBloc(bloc, ouvert) {
+    bloc.classList.toggle('dojo-replie', !ouvert);
+    var h = bloc.querySelector(':scope > .dojo-titre');
+    if (h) h.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+  }
+  document.querySelectorAll('.dojo-bloc').forEach(function (bloc) {
+    var h = bloc.querySelector(':scope > .dojo-titre');
+    if (!h) return;
+    h.setAttribute('role', 'button');
+    h.setAttribute('tabindex', '0');
+    ouvrirBloc(bloc, false);
+    function basculer() { ouvrirBloc(bloc, bloc.classList.contains('dojo-replie')); }
+    h.addEventListener('click', basculer);
+    h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); basculer(); } });
+  });
+
   var boutons = document.querySelectorAll('.filtre[data-matiere]');
   var vide = document.querySelector('.dojo-vide');
   var rangNiveau = document.querySelector('.filtres-niveau');
@@ -468,6 +485,7 @@
   function aller(t) {
     var genre = (type === 'quiz') ? 'quiz' : 'fiches';
     var bloc = document.querySelector('.dojo-bloc[data-bloc="' + genre + '"]');
+    if (bloc) ouvrirBloc(bloc, true);
     var cible = null;
     if (bloc) bloc.querySelectorAll('[data-matiere]').forEach(function (x) {
       if (!cible && !x.hidden && titreDe(x) === t) cible = x;
