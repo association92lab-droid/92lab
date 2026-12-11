@@ -2715,3 +2715,34 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .dev-source { opacity: .65; font-size: .9rem; }
 .bloc-videos-corps .liste-devs { margin: 0 0 16px; }
 .bloc-videos-corps .dev-carte { background: #1a1a28; }
+
+/* Espace Objectif Brevet : fiches de vocabulaire et d'entraînement */
+.fv-sommaire { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 24px; }
+.fv-sommaire button, .fv-bascule, .fv-verifier { font: inherit; font-weight: 600; color: #fff; background: #1d1d2b; border: 1px solid rgba(98, 179, 209, .35); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.fv-sommaire button:hover, .fv-bascule:hover, .fv-verifier:hover:not(:disabled) { border-color: var(--bleu-clair); }
+.fv-encadre { border-radius: 18px; padding: 18px 22px; background: rgba(98, 179, 209, .1); border: 1px solid rgba(98, 179, 209, .3); margin-bottom: 30px; }
+.fv-probleme { margin: 0 0 10px; font-family: var(--police-titre); font-weight: 700; font-size: 1.15rem; }
+.fv-encadre ul { margin: 0; padding-left: 20px; line-height: 1.7; }
+.fv-astuce, .fv-consigne { opacity: .8; margin: 10px 0 0; }
+.fv-groupe { margin: 26px 0 12px; color: var(--bleu-clair); font-size: 1.1rem; }
+.fv-mots { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.fv-mot { font: inherit; color: #fff; text-align: left; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border-radius: 16px; background: #12121c; border: 1px solid rgba(98, 179, 209, .25); cursor: pointer; }
+.fv-mot strong { font-family: var(--police-titre); font-size: 1.05rem; background: var(--degrade); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.fv-def { line-height: 1.5; opacity: .9; }
+.fv-cache .fv-mot .fv-def { filter: blur(6px); opacity: .5; user-select: none; }
+.fv-cache .fv-mot.fv-vu .fv-def { filter: none; opacity: .9; }
+.fv-ex { display: flex; flex-direction: column; margin-bottom: 30px; }
+.fv-q { padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, .08); }
+.fv-q > p { margin: 0 0 12px; line-height: 1.5; }
+.fv-retour { margin: 10px 0 0 !important; }
+.fv-saisie { display: flex; flex-wrap: wrap; gap: 10px; }
+.fv-saisie input, .fv-q textarea { font: inherit; color: #fff; background: #1d1d2b; border: 1px solid rgba(98, 179, 209, .35); border-radius: 12px; padding: 10px 14px; }
+.fv-saisie input { flex: 1; min-width: 200px; }
+.fv-saisie input.juste { border-color: #3ccf86; background: #1f6b45; }
+.fv-saisie input.faux { border-color: #ff6b81; background: #7a2333; }
+.fv-q textarea { width: 100%; box-sizing: border-box; resize: vertical; line-height: 1.5; }
+.fv-correction { margin-top: 10px; }
+.fv-correction summary { cursor: pointer; color: var(--bleu-clair); font-weight: 600; }
+.fv-correction > div { margin-top: 10px; padding: 14px 18px; border-radius: 14px; background: rgba(60, 207, 134, .1); border: 1px solid rgba(60, 207, 134, .35); line-height: 1.6; }
+.fv-correction > div p { margin: 0 0 8px; }
+.fv-score { margin-bottom: 30px; }
