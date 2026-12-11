@@ -47,4 +47,13 @@ window.DEVELOPPEMENTS_BREVET = [
     lien: "https://histographie.net/wp-content/uploads/2025/11/NOUVEAUX-SUJET-DE-BREVET-2026-ESPACES-PRODUCTIFS.pdf"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    titre: "Sujet officiel du brevet 2023 : les espaces productifs",
+    description: "Sujet complet d'histoire-géo-EMC (série générale). L'exercice de géographie porte sur les espaces productifs : un développement construit d'une vingtaine de lignes et une carte à compléter. Sans corrigé.",
+    source: "Éduscol (ministère de l'Éducation nationale)",
+    lien: "https://eduscol.education.gouv.fr/sites/default/files/document/23genhgemcan1pdf-102387.pdf"
+  },
+
 ];
