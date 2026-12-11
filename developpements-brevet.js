@@ -56,5 +56,14 @@ window.DEVELOPPEMENTS_BREVET = [
     lien: "documents/brevet-2023-histoire-geo-emc-amerique-du-nord-sujet.pdf"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    titre: "Corrigé du brevet 2023 (Amérique du Nord)",
+    description: "Le corrigé détaillé du sujet ci-dessus, avec le développement construit sur les espaces productifs (exemple de Toulouse) et la correction de la carte.",
+    source: "benprofparticulier.fr",
+    lien: "https://benprofparticulier.fr/annales/brevet/2023/histoire-geographie-emc-serie-generale-amerique-du-nord"
+  },
+
 
 ];
