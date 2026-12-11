@@ -2696,3 +2696,14 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 
 /* Espace Objectif Brevet : étiquette du type de vidéo (classement par chapitre) */
 .video-type { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600; background: rgba(98, 179, 209, .15); color: var(--bleu-clair); }
+
+/* Espace Objectif Brevet : chapitres de vidéos dépliables */
+.bloc-videos-aide { opacity: .75; margin: 0 0 6px; }
+.bloc-videos summary { flex-direction: row; align-items: center; justify-content: space-between; gap: 14px; }
+.bloc-videos summary::after { content: '▾'; font-size: 1.3rem; color: var(--bleu-clair); transition: transform .2s; }
+.bloc-videos[open] summary::after { transform: rotate(180deg); }
+.bloc-videos .dev-titre { flex: 1; }
+.bloc-videos-nb { white-space: nowrap; padding: 4px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600; background: rgba(98, 179, 209, .15); color: var(--bleu-clair); }
+.bloc-videos-corps { padding: 0 22px 6px; }
+.bloc-videos-corps .grille-videos { margin-top: 0; }
+@media (max-width: 560px) { .bloc-videos summary { flex-wrap: wrap; } }
