@@ -33,6 +33,19 @@
   ============================================================
 */
 
+/*
+  CHAPITRES DE CHAQUE MATIÈRE (facultatif)
+  Les chapitres écrits ici s'affichent dans cet ordre, même s'ils
+  n'ont pas encore de vidéo. Écris-les exactement comme dans la
+  ligne "chapitre" des vidéos.
+*/
+window.CHAPITRES_BREVET = {
+  geographie: [
+    "Chap. 1 : Les aires urbaines, nouvelle géographie d'une France mondialisée",
+    "Chap. 2 : Les espaces productifs et leurs évolutions"
+  ]
+};
+
 window.VIDEOS_BREVET = [
 
   {
