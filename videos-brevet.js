@@ -75,4 +75,22 @@ window.VIDEOS_BREVET = [
     lien: "https://www.youtube.com/watch?v=XNMkg1rbVZY"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs en France, cours de géographie 3e en 8 min",
+    chaine: "MyRebond",
+    lien: "https://www.youtube.com/watch?v=RELMr-_vKcE"
+  },
+
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs en France : révision brevet",
+    chaine: "Alpha Gosse",
+    lien: "https://www.youtube.com/watch?v=ZjzxAKmqzIE"
+  },
+
 ];
