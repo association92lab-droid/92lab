@@ -2746,3 +2746,6 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .fv-correction > div { margin-top: 10px; padding: 14px 18px; border-radius: 14px; background: rgba(60, 207, 134, .1); border: 1px solid rgba(60, 207, 134, .35); line-height: 1.6; }
 .fv-correction > div p { margin: 0 0 8px; }
 .fv-score { margin-bottom: 30px; }
+
+/* Sommaire de la fiche : les titres ne passent pas sous le menu fixe */
+[id^="fv-"] { scroll-margin-top: 100px; }
