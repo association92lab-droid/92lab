@@ -2749,3 +2749,12 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 
 /* Sommaire de la fiche : les titres ne passent pas sous le menu fixe */
 [id^="fv-"] { scroll-margin-top: 100px; }
+
+/* Fiche : page d'accueil avec deux grands boutons */
+.fv-choix { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin: 10px 0 20px; }
+.fv-gros-bouton { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 34px 24px; border-radius: 22px; background: var(--degrade); color: #fff; text-decoration: none; box-shadow: 0 10px 28px rgba(61, 53, 179, .35); transition: transform .2s, box-shadow .2s; }
+.fv-gros-bouton:hover, .fv-gros-bouton:focus-visible { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(98, 179, 209, .45); }
+.fv-gros-bouton span { font-size: 3rem; line-height: 1; }
+.fv-gros-bouton strong { font-family: var(--police-titre); font-size: 1.6rem; }
+.fv-gros-bouton em { font-style: normal; opacity: .92; line-height: 1.5; }
+.fv-lien-autre { display: inline-block; margin: 26px 0 10px; padding: 10px 20px; border-radius: 999px; background: var(--degrade); color: #fff; font-weight: 600; text-decoration: none; }
