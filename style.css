@@ -2689,3 +2689,7 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 
 /* Espace Objectif Brevet : texte d'introduction sur une ligne quand il y a la place, sinon lignes équilibrées */
 #hero-texte { max-width: 860px; text-wrap: balance; }
+
+/* Espace Objectif Brevet : icône au-dessus du titre, titres bien centrés */
+.hero-emoji { display: block; font-size: 3.2rem; line-height: 1; margin: 6px 0 10px; }
+#hero-accroche { padding-left: 6px; } /* compense l'espacement après la dernière lettre */
