@@ -93,4 +93,40 @@ window.VIDEOS_BREVET = [
     lien: "https://www.youtube.com/watch?v=ZjzxAKmqzIE"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs français : industrie, agriculture, tourisme et affaires",
+    chaine: "Objectif Révisions",
+    lien: "https://www.youtube.com/watch?v=cLWaOZ3FHjo"
+  },
+
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs en France",
+    chaine: "Histoire d'une prof",
+    lien: "https://www.youtube.com/watch?v=_M6POsCUYT4"
+  },
+
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs français : cours simple et complet",
+    chaine: "BAba Formation",
+    lien: "https://www.youtube.com/watch?v=9onQgG8WbRY"
+  },
+
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs (Brevet 3e)",
+    chaine: "Stéphane Descazeaux",
+    lien: "https://www.youtube.com/watch?v=wv5vrIbyFys"
+  },
+
 ];
