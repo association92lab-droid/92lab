@@ -57,4 +57,22 @@ window.VIDEOS_BREVET = [
     lien: "https://www.youtube.com/watch?v=lZlXrvz_yqE"
   },
 
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Brevet en 6 min : Les espaces productifs, cours complet",
+    chaine: "Stéphane Descazeaux",
+    lien: "https://www.youtube.com/watch?v=IKe2pIQged0"
+  },
+
+  {
+    matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
+    type: "cours",
+    titre: "Les espaces productifs",
+    chaine: "Savoir + / Histoire-Géo-EMC",
+    lien: "https://www.youtube.com/watch?v=XNMkg1rbVZY"
+  },
+
 ];
