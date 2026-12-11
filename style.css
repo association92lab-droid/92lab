@@ -2671,7 +2671,7 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .dev-titre { font-family: var(--police-titre); font-weight: 700; font-size: 1.2rem; }
 .dev-sujet { opacity: .8; font-style: italic; }
 .dev-ouvrir { align-self: flex-start; margin-top: 6px; padding: 6px 14px; border-radius: 999px; background: var(--degrade); color: #fff; font-weight: 600; font-size: .9rem; }
-.dev-carte[open] .dev-ouvrir { display: none; }
+.dev-carte[open] > summary .dev-ouvrir { display: none; }
 .dev-texte, .bq-corps { padding: 0 22px 22px; line-height: 1.7; }
 .dev-texte p { margin: 0 0 14px; }
 .bq-question { padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, .08); }
@@ -2707,3 +2707,11 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .bloc-videos-corps { padding: 0 22px 6px; }
 .bloc-videos-corps .grille-videos { margin-top: 0; }
 @media (max-width: 560px) { .bloc-videos summary { flex-wrap: wrap; } }
+
+/* Espace Objectif Brevet : documents dans les développements construits */
+.dev-doc { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; }
+.dev-doc .dev-ouvrir { text-decoration: none; }
+.dev-desc { opacity: .9; }
+.dev-source { opacity: .65; font-size: .9rem; }
+.bloc-videos-corps .liste-devs { margin: 0 0 16px; }
+.bloc-videos-corps .dev-carte { background: #1a1a28; }
