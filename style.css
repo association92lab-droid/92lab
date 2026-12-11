@@ -2801,3 +2801,16 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .cq-t { font: 700 15px Arial, sans-serif; fill: #222; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
 .cq-t2 { font: 600 12.5px Arial, sans-serif; fill: #222; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
 .cq-mer { font: italic 13px Georgia, serif; fill: #3c7aa0; }
+
+/* Textes à trous */
+.tt-texte { border-radius: 18px; padding: 20px 24px; background: #12121c; border: 1px solid rgba(98, 179, 209, .25); line-height: 2.3; font-size: 1.05rem; }
+.tt-texte p { margin: 0 0 14px; }
+.tt-trou { display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.tt-trou input { font: inherit; color: #fff; background: #1d1d2b; border: 0; border-bottom: 2px solid var(--bleu-clair); border-radius: 6px 6px 0 0; padding: 2px 6px; max-width: 60vw; }
+.tt-trou input:focus { outline: 2px solid var(--bleu-clair); }
+.tt-trou input::placeholder { color: #8a8aa0; }
+.tt-trou input.juste { background: #1f6b45; border-bottom-color: #3ccf86; }
+.tt-trou input.ortho { background: #6b5a1f; border-bottom-color: #f3c612; }
+.tt-trou input.faux { background: #7a2333; border-bottom-color: #ff6b81; }
+.tt-note { font-size: .85rem; white-space: normal; }
+.tt-bilan { margin: 6px 0 0; padding: 12px 16px; border-radius: 12px; background: rgba(243, 198, 18, .12); border: 1px solid rgba(243, 198, 18, .4); }
