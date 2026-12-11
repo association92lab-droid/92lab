@@ -8,6 +8,12 @@
 
   matiere : francais, histoire, geographie, emc, maths,
             physique-chimie, svt, technologie ou oral
+  chapitre: (facultatif) le titre du chapitre, par exemple
+            "Chap. 2 : Les espaces productifs et leurs évolutions".
+            Dès qu'une vidéo d'une matière a un chapitre, les vidéos
+            de cette matière sont rangées par chapitre (dans l'ordre
+            Chap. 1, Chap. 2…). Écris le chapitre exactement pareil
+            pour toutes les vidéos du même chapitre.
   type    : cours, exercices ou methodo
             (tu peux aussi écrire un autre mot, par exemple
             "Sujets du brevet" : une nouvelle rubrique apparaîtra)
@@ -18,6 +24,7 @@
   Exemple :
   {
     matiere: "maths",
+    chapitre: "Chap. 3 : Le théorème de Pythagore",
     type: "cours",
     titre: "Le théorème de Pythagore",
     chaine: "Nom de la chaîne",
@@ -30,6 +37,7 @@ window.VIDEOS_BREVET = [
 
   {
     matiere: "geographie",
+    chapitre: "Chap. 2 : Les espaces productifs et leurs évolutions",
     type: "cours",
     titre: "Les espaces productifs français et leurs évolutions",
     chaine: "Salle104",
