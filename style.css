@@ -2686,3 +2686,6 @@ a.matiere-brevet { color: inherit; text-decoration: none; }
 .bq-score { margin-top: 16px; padding: 16px 18px; border-radius: 14px; background: rgba(98, 179, 209, .12); }
 .bq-score p { margin: 0 0 12px; }
 .bq-recommencer { font: inherit; font-weight: 600; color: #fff; background: var(--degrade); border: 0; border-radius: 999px; padding: 8px 18px; cursor: pointer; }
+
+/* Espace Objectif Brevet : texte d'introduction sur une ligne quand il y a la place, sinon lignes équilibrées */
+#hero-texte { max-width: 860px; text-wrap: balance; }
