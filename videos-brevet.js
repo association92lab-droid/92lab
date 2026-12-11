@@ -28,4 +28,12 @@
 
 window.VIDEOS_BREVET = [
 
+  {
+    matiere: "geographie",
+    type: "cours",
+    titre: "Les espaces productifs français et leurs évolutions",
+    chaine: "Salle104",
+    lien: "https://www.youtube.com/watch?v=lZlXrvz_yqE"
+  },
+
 ];
